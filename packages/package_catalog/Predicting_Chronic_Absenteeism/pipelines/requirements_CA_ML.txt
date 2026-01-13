@@ -1,6 +1,6 @@
 tslearn==0.4.1
 tsfresh==0.17.0
-dash==1.19.0
+dash==2.15.0
 dash_cytoscape==0.2.0
 gevent==23.9.1
 flask_cors==3.0.10
@@ -11,7 +11,7 @@ ipywidgets==7.6.3
 azureml-core==1.23.0
 azure-kusto-data[pandas]
 azure-kusto-ingest[pandas]
-azure-core==1.14.0
+azure-core==1.38.0
 numpy>=1.17.2
 pandas>=0.25.1
 scipy>=1.4.1
